@@ -1,0 +1,10 @@
+.env
+.venv/
+data/*
+!data/README.md
+models/
+node_modules/
+frontend/dist/
+__pycache__/
+.pytest_cache/
+.ruff_cache/

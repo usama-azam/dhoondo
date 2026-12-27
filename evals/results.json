@@ -1,0 +1,105 @@
+{
+  "products": 1567,
+  "queries": 210,
+  "another_photo": {
+    "same_product_at_1": 0.6,
+    "same_product_at_5": 0.857,
+    "same_product_at_10": 0.91,
+    "mrr": 0.713,
+    "group_at_10": 0.941
+  },
+  "phone_photo": {
+    "same_product_at_1": 0.5,
+    "same_product_at_5": 0.795,
+    "same_product_at_10": 0.848,
+    "mrr": 0.624,
+    "group_at_10": 0.94
+  },
+  "brands_per_search": 2.133,
+  "confidence": {
+    "cutoff": 0.75,
+    "real_items_above": 0.957,
+    "off_topic": 8,
+    "off_topic_above": 0.125
+  },
+  "change_colour": {
+    "pairs": 83,
+    "at_1": 0.807,
+    "at_5": 0.976
+  },
+  "options": {
+    "phone_photo_with_right_type": {
+      "same_product_at_1": 0.514,
+      "same_product_at_5": 0.795,
+      "same_product_at_10": 0.852,
+      "mrr": 0.634,
+      "group_at_10": 1.0
+    },
+    "one_photo_indexed": {
+      "same_product_at_1": 0.59,
+      "same_product_at_5": 0.805,
+      "same_product_at_10": 0.867,
+      "mrr": 0.689,
+      "group_at_10": 0.932
+    },
+    "two_photos_indexed": {
+      "same_product_at_1": 0.638,
+      "same_product_at_5": 0.852,
+      "same_product_at_10": 0.89,
+      "mrr": 0.733,
+      "group_at_10": 0.922
+    },
+    "text_weight": {
+      "0.0": {
+        "at_1": 0.518,
+        "at_5": 0.928
+      },
+      "0.2": {
+        "at_1": 0.639,
+        "at_5": 0.952
+      },
+      "0.35": {
+        "at_1": 0.735,
+        "at_5": 0.964
+      },
+      "0.5": {
+        "at_1": 0.807,
+        "at_5": 0.976
+      },
+      "0.65": {
+        "at_1": 0.819,
+        "at_5": 0.976
+      },
+      "0.8": {
+        "at_1": 0.735,
+        "at_5": 0.976
+      }
+    },
+    "cutoff": {
+      "0.6": {
+        "real_above": 1.0,
+        "off_topic_above": 1.0
+      },
+      "0.65": {
+        "real_above": 1.0,
+        "off_topic_above": 1.0
+      },
+      "0.7": {
+        "real_above": 0.99,
+        "off_topic_above": 0.625
+      },
+      "0.75": {
+        "real_above": 0.957,
+        "off_topic_above": 0.125
+      },
+      "0.8": {
+        "real_above": 0.795,
+        "off_topic_above": 0.0
+      },
+      "0.85": {
+        "real_above": 0.605,
+        "off_topic_above": 0.0
+      }
+    }
+  }
+}

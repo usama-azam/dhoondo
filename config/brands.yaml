@@ -1,0 +1,85 @@
+# Brands the pipeline collects from. Each one publishes a public Shopify product feed.
+#
+# Before adding a brand, read its robots.txt and its terms of service. If either says no to
+# scraping or copying, put it under `excluded` with the reason instead. Terms checked 2026-12-27.
+# To take a brand down, set `enabled: false` and run the pipeline: its products are removed.
+
+brands:
+  jdot:
+    name: J.
+    domain: www.junaidjamshed.com
+    collections:
+      - { handle: mens-stitched, gender: men }
+      - { handle: mens-waist-coat, gender: men }
+      - { handle: mens-sweaters, gender: men }
+      - { handle: mens-foot-wear, gender: men }
+      - { handle: mens-foot-wear-sandals, gender: men }
+
+  gulahmed:
+    name: Gul Ahmed
+    domain: www.gulahmedshop.com
+    collections:
+      - { handle: salt-western-wear-men, gender: men }
+      - { handle: mens-clothes-eastern, gender: men }
+      - { handle: accessories-casual-shoes, gender: women }
+      - { handle: accessories-ethnic-shoes, gender: women }
+      - { handle: accessories-formal-shoes, gender: women }
+
+  alkaram:
+    name: Alkaram Studio
+    domain: www.alkaramstudio.com
+    collections:
+      - { handle: men-rtw, gender: men }
+      - { handle: men-western, gender: men }
+      - { handle: men-kurta, gender: men }
+      - { handle: footwear, gender: women }
+
+  bonanza:
+    name: Bonanza Satrangi
+    domain: bonanzasatrangi.com
+    collections:
+      - { handle: mens-sweaters, gender: men }
+      - { handle: men-ready-to-wear, gender: men }
+      - { handle: mens, gender: men }
+
+  furor:
+    name: Furor
+    domain: furorjeans.com
+    collections:
+      - { handle: men, gender: men }
+
+  ndure:
+    name: Ndure
+    domain: www.ndure.com
+    collections:
+      - { handle: men-all-shoes, gender: men }
+      - { handle: women-all-shoes, gender: women }
+
+  servis:
+    name: Servis
+    domain: servis.pk
+    collections:
+      - { handle: men-formal-shoes, gender: men }
+      - { handle: men-sneakers, gender: men }
+      - { handle: men-sports, gender: men }
+      - { handle: casual-men, gender: men }
+      - { handle: men-sandal-chapal, gender: men }
+      - { handle: women-sandal-heels, gender: women }
+      - { handle: close-shoes-ladies, gender: women }
+
+  stylo:
+    name: Stylo
+    domain: stylo.pk
+    collections:
+      - { handle: sneakers, gender: women }
+      - { handle: sandals, gender: women }
+      - { handle: ladies-formal-shoes, gender: women }
+      - { handle: ladies-casual-shoes, gender: women }
+
+excluded:
+  khaadi: No public product feed, and robots.txt disallows /women/ and search pages.
+  sapphire: No public product feed.
+  outfitters: Terms of service forbid scraping.
+  bata: Terms of service forbid scraping.
+  limelight: Terms of service forbid copying any part of the site without written permission.
+  breakout: Terms could not be read automatically (robots.txt disallows /policies/).

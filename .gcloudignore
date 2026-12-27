@@ -1,0 +1,14 @@
+# What `gcloud run deploy` leaves out of the upload. Unlike Git, it does send data/qdrant.
+.git
+.gcloudignore
+.venv/
+.env
+data/feeds/
+data/eval.db
+models/
+node_modules/
+frontend/dist/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+data/qdrant/.lock

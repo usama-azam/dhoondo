@@ -1,0 +1,14 @@
+.git
+.venv
+.env
+data/feeds
+data/eval.db
+models
+**/node_modules
+**/dist
+**/__pycache__
+.pytest_cache
+.ruff_cache
+docs
+evals
+data/qdrant/.lock
